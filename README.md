@@ -1,17 +1,58 @@
-![baner](./baner/welcome.jpg)
-<h1 align="center">Hi 👋, I'm Mohammad Amin</h1>
-<h3 align="center">A passionate backend developer from Iran</h3>
-<p align="right">
-  <img align="right" src="/baner/Tech Coding GIF by Persona.gif" alt="My image" style="float: right; width: 300px;">
-</p>
+# Mohammad Amin Heidary
 
-- 🔭 I’m currently working on [learning JavaScript and improving my coding skills.](https://github.com/mohammadaminheidary/javascript-me)
+### Computer Engineering Student | Software Developer
 
-- 👯 I’m looking to collaborate on **beginner-friendly JavaScript projects.**
+I'm a Computer Engineering student interested in building software, exploring data, and understanding how technology works.
 
-- 🤝 I’m looking for help with **learning advanced JavaScript concepts.**
+I enjoy working with Python, web technologies, and data-driven solutions. I'm continuously learning, experimenting with new tools, and building projects to improve my technical skills.
 
-- 📫 How to reach me **mohammadaminheydary2006@gmail.com**
+---
+
+### Tech Stack
+
+**Languages & Web Development**
+
+![My Skills](https://skillicons.dev/icons?i=python,js,html,css,tailwind)
+
+**Data Science & Machine Learning**
+
+- NumPy
+- Pandas
+- Scikit-learn
+- Matplotlib
+
+**Tools & Environment**
+
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,django)
+
+---
+
+### Featured Projects
+
+**[Amazon Sales Analysis](https://github.com/mohammadaminheidary/amazon-sales-analysis)**
+
+Data analysis project focused on exploring sales data, identifying patterns, and extracting meaningful business insights.
+
+**[Karban](https://github.com/mohammadaminheidary/Karban)**
+
+A workshop management system designed to organize business operations and simplify daily workflows.
+
+**Used Car Price Prediction**
+
+A machine learning project involving data preprocessing, exploratory data analysis, feature engineering, and regression model evaluation using real-world vehicle listings.
+
+---
+
+### Currently Learning
+
+- Improving JavaScript and web development skills
+- Exploring software architecture and backend development
+- Deepening my understanding of Machine Learning
+- Building practical software projects
+
+---
+
+*Always learning. Always building.*
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
