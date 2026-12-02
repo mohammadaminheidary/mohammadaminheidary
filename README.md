@@ -1,4 +1,4 @@
-# Mohammad Amin Heidary
+# Amin Heidary
 
 ### Computer Engineering Student | Software Developer
 
